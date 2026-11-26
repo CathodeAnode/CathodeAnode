@@ -7,3 +7,7 @@
 **C++** is second. However, I prefer it more.
 
 **JavaScript** and **Java** are the worst.
+
+---
+
+Also, I made a cool site: [cathodeanode.ca](https://cathodeanode.ca)
