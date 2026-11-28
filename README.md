@@ -11,3 +11,7 @@
 ---
 
 Also, I made a cool site: [cathodeanode.ca](https://cathodeanode.ca)
+
+---
+
+![Profile views](https://komarev.com/ghpvc/?username=CathodeAnode)
